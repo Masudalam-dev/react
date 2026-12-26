@@ -1,0 +1,9 @@
+
+.header {
+    background-color: gold;
+    opacity: 0.8;
+    padding: 20px;
+    letter-spacing: 0.1em;
+    color: white;
+    font-weight: bold;
+}

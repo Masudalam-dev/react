@@ -1,0 +1,6 @@
+.footer {
+    margin-top: auto;
+    color: gray;
+    display: flex;
+    justify-content: center;
+}
