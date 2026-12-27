@@ -1,0 +1,10 @@
+.img-circle {
+    background-image: url("../assets/MA_Professional.jpeg");
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 5px solid #f8f9fa;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
