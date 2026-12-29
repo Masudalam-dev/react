@@ -1,0 +1,46 @@
+.card {
+    width: 100%;
+    max-width: 380px;
+    background-color: #22223b;
+    color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.card__header {
+    padding: 24px;
+}
+
+.card__title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.card__body {
+    background-color: #4a4e69;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.card__details {
+    min-width: 0;
+}
+
+.card__phone,
+.card__email {
+    margin: 8px 0;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}

@@ -1,9 +1,18 @@
 :root {
     --heading-color: #212529;
 }
-body {
+
+.app {
+    width: 100%;
     display: flex;
-    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.app__hero {
+    max-width: 90%;
+    text-align: center;
 }
 
 .hero__title {
@@ -14,4 +23,12 @@ body {
     letter-spacing: 0.1rem;
     color: var(--heading-color);
 
+}
+
+.app__contacts {
+    max-width: 90%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
