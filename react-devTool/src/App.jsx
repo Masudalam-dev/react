@@ -1,4 +1,4 @@
-import Card from "./components/Card";
+import Card, { Avatar } from "./components/Card";
 import "./App.css";
 
 const contacts = [
@@ -45,8 +45,13 @@ function App() {
     <main className="app">
       <section className="app__hero">
         <h1 className="hero__title">Masud Alam</h1>
-       <img src="" alt="" />
-
+        <Avatar 
+        className = "hero__img"
+        img = {contacts[0].img}
+        name = {contacts[0].name}
+        width = "150px"
+        height = "150px"
+        />
       </section>
 
       <section className="app__contacts">

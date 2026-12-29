@@ -10,10 +10,9 @@ function Card(props) {
             </div>
             
             <div className="card__body">
-                <Avatar>
-                    img = {props.img}
-                </Avatar>
-            
+                <Avatar 
+                img = {props.img}
+                />
                 <div className="card__details">
                     <p className="card__phone">{props.tel}</p>
                     <p className="card__email">{props.email}</p>
@@ -26,3 +25,4 @@ function Card(props) {
 }
 
 export default Card;
+export { Avatar };
