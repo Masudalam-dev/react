@@ -1,9 +1,11 @@
+import { hydrateRoot } from "react-dom/client";
 import "./MasudImage.css";
 
-function MasudImage() {
+function MasudImage(props) {
     return (
-        <div className="img-circle">
-        </div>
+        <section>
+            <div className="img-circle"></div>
+        </section>
     )
 }
 
