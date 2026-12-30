@@ -37,10 +37,3 @@
 .card__details {
     min-width: 0;
 }
-
-.card__phone,
-.card__email {
-    margin: 8px 0;
-    font-size: 0.9rem;
-    overflow-wrap: anywhere;
-}

@@ -1,4 +1,5 @@
 import Avatar from "./Avatar";
+import Detail from "./Detail";
 import "./Card.css";
 
 function Card(props) {
@@ -14,8 +15,10 @@ function Card(props) {
                 img = {props.img}
                 />
                 <div className="card__details">
-                    <p className="card__phone">{props.tel}</p>
-                    <p className="card__email">{props.email}</p>
+                    <Detail info = {props.tel}/>
+                    <Detail info = {props.email} />
+                    {/* <Detail info = {props.name} /> */}
+                    
                 </div>
             </div>
             
